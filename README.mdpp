@@ -1,0 +1,8 @@
+::set version "v0.1.0"
+// ::set platform env("PLATFORM", "apple")
+// ::include "README.mdpp" var=mdpp_file
+# md++ - A High Level Markdown DSL
+
+This README was generated with `md++`
+// ${mdpp_file.display}
+// in ${mdpp_file.length} lines!
